@@ -5,15 +5,33 @@
 
 # Gry
 
-- javascript-tetris (https://github.com/jakesgordon/javascript-tetris)
-- javascript-tiny-platformer (https://github.com/jakesgordon/javascript-tiny-platformer)
+- breakout (https://github.com/jakesgordon/javascript-breakout)
+- tower (https://github.com/jakesgordon/javascript-tower-platformer)
 
 # Wizja Projektu
 
 Celem projektu jest stworzenie pary komponentów posiadających dzielony interfejs służący do komunikacji między istniejącą grą, a oddzielnym serwerem web'owym. 
 
 
-Pierwszy z komponentów będzie obsługiwał komunikację z grą Tetris https://github.com/jakesgordon/javascript-tetris.
-Gracz jest odpowiedzialny za sterowanie klockami, natomiast serwer będzie odpowiadał ~~za szybkość ich poruszania (akceleracje?), zliczanie punktów~~, stan gry, przesłanie konfiguracji początkowej (mającej wpływ na trudność rozgrywki) itd.
+Pierwszy z komponentów będzie obsługiwał komunikację z grą Brekout https://github.com/jakesgordon/javascript-tetris.
+
+Zasady: 
+Gracz porusza platformę i odbija piłkę. Celem jest uderzenie wszystkich klocków. Gdy gracz nie odbije piłki straci życia.
+Uderzenie każdego klocka zwiększa ilość punktów.
+
+Wiek gracza wpływa na trudność rozgrywki: ilość żyć, punktów za klocek, ile razy trzeba go uderzyć (może?)
+
  
-Drugi z komponentów będzie obsługiwał komunikację z grą Tiny-platformer https://github.com/jakesgordon/javascript-tiny-platformer. Celem gracza jest zebranie wszystkich "monet" przy straceniu jak najmniejszej ilości "żyć". Gracz jest odpowiedzialny za sterowanie swoją "postacią", a sama gra komunikuje się z serwerem przesyłając mu ilość punktów oraz stan gry. Sam serwer przy rozpoczęciu gry może przesłać konfigurację początkową (decydującą o trudności rozgrywki).
+Drugi z komponentów będzie obsługiwał komunikację z Tower https://github.com/jakesgordon/javascript-tower-platformer. 
+
+Zasady:
+Gracz stara się wejść jak najwyżej wierzy. Zebranie monety zwiększa ilość punktów. Kolizja z przeciwnikiem zmniejsza ilość punktów i zrzuca gracza niżej.
+
+Wiek gracza wpływa na trudność rozgrywki: punkty za monetę, czy kolizja z przeciwnikiem kończy grę.
+
+
+
+Komunikacja z serwerem:
+
+- komponent gry zostaje wysłany na serwer/jest na serwerze.
+- ...
