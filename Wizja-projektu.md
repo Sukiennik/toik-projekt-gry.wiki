@@ -16,21 +16,21 @@
 Celem projektu jest stworzenie pary komponentów posiadających dzielony interfejs służący do komunikacji między istniejącą grą, a oddzielnym serwerem web'owym. 
 
 
-##15-PUZZLE:
+## 15-PUZZLE:
 
 Zasady: Gracz musi ułożyć 15 liczb na zamkniętym gridzie w "wężyk" rosnąco. 
 
 Wprowadzenie poziomów trudności: wielkość grida, ograniczona ilość ruchów
 
 
-##COLOR-LINES:
+## COLOR-LINES:
 
 Zasady: Gracz próbuję ustawić kulki tego samego koloru w szeregu o minamalnej wielkości 5. Przy każdym ruchu na gridzie pojawiają się nowe kulki o różnych kolorach utrudniając tworzenie kolejnych szeregów.
 
 Wprowadzenie poziomów trudności: ilość pojawiających się kulek, długość szeregu
 
 
-##PING-PONG (w razie gdy któraś z gier jest już zajęta):
+## PING-PONG (w razie gdy któraś z gier jest już zajęta):
 
 Zasady: Gracz walczy z AI w ping-pong'a. (10)
 
