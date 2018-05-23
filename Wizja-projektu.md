@@ -5,33 +5,42 @@
 
 # Gry
 
-- breakout (https://github.com/jakesgordon/javascript-breakout)
-- tower (https://github.com/jakesgordon/javascript-tower-platformer)
+- ~~breakout (https://github.com/jakesgordon/javascript-breakout)~~
+- ~~tower (https://github.com/jakesgordon/javascript-tower-platformer)~~
+- 15-puzzle (https://github.com/arnisritins/15-Puzzle)
+- color-lines (https://github.com/arnisritins/Color-Lines)
+- ping-pong (https://github.com/jakesgordon/javascript-pong)
 
 # Wizja Projektu
 
 Celem projektu jest stworzenie pary komponentów posiadających dzielony interfejs służący do komunikacji między istniejącą grą, a oddzielnym serwerem web'owym. 
 
 
-Pierwszy z komponentów będzie obsługiwał komunikację z grą Brekout https://github.com/jakesgordon/javascript-tetris.
+##15-PUZZLE:
 
-Zasady: 
-Gracz porusza platformę i odbija piłkę. Celem jest uderzenie wszystkich klocków. Gdy gracz nie odbije piłki straci życia.
-Uderzenie każdego klocka zwiększa ilość punktów.
+Zasady: Gracz musi ułożyć 15 liczb na zamkniętym gridzie w "wężyk" rosnąco. 
 
-Wiek gracza wpływa na trudność rozgrywki: ilość żyć, punktów za klocek, ile razy trzeba go uderzyć (może?)
-
- 
-Drugi z komponentów będzie obsługiwał komunikację z Tower https://github.com/jakesgordon/javascript-tower-platformer. 
-
-Zasady:
-Gracz stara się wejść jak najwyżej wierzy. Zebranie monety zwiększa ilość punktów. Kolizja z przeciwnikiem zmniejsza ilość punktów i zrzuca gracza niżej.
-
-Wiek gracza wpływa na trudność rozgrywki: punkty za monetę, czy kolizja z przeciwnikiem kończy grę.
+Wprowadzenie poziomów trudności: wielkość grida, ograniczona ilość ruchów
 
 
+##COLOR-LINES:
 
-Komunikacja z serwerem:
+Zasady: Gracz próbuję ustawić kulki tego samego koloru w szeregu o minamalnej wielkości 5. Przy każdym ruchu na gridzie pojawiają się nowe kulki o różnych kolorach utrudniając tworzenie kolejnych szeregów.
 
-- komponent gry zostaje wysłany na serwer/jest na serwerze.
-- ...
+Wprowadzenie poziomów trudności: ilość pojawiających się kulek, długość szeregu
+
+
+##PING-PONG (w razie gdy któraś z gier jest już zajęta):
+
+Zasady: Gracz walczy z AI w ping-pong'a. (10)
+
+Wprowadzenie poziomów trudności: szybkość poruszania się przeciwnika, spowolnienie gracza, normalizacja punktów
+
+
+
+# Komunikacja z serwerem:
+
+- REST
+- kontrola zwracana do serwera po wysłaniu ilości punktów
+- config uzupełniany przy pierwszym http GET
+- punkty i kontrola zwracana przez POST ( window.location -> response )
